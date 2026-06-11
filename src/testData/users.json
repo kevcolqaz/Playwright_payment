@@ -1,0 +1,10 @@
+{
+  "admin": {
+    "username": "admin@example.com",
+    "password": "P@ssw0rd!"
+  },
+  "operator": {
+    "username": "operator@example.com",
+    "password": "P@ssw0rd!"
+  }
+}
